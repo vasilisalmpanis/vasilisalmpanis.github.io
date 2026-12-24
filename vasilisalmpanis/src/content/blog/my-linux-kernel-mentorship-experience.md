@@ -1,7 +1,7 @@
 ---
 title: 'My journey in the Linux Kernel Mentorship Program'
 description: 'How I got one of my first patches merged into the Linux kernel'
-pubDate: 'Dec 19 2026'
+pubDate: 'Dec 24 2026'
 ---
 
 #### Why get into the kernel in the first place?
@@ -133,6 +133,8 @@ function failed.
 - **USB gadget, pch_udc** ([54d2414e0af1](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=54d2414e0af1)): when probe failed, the error path tried to remove a gadget that
 had never been added.
 - **i2c** ([b15b548d52b4](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=b15b548d52b4)): a use-after-free when a new device was created while its adapter was being removed.
+- **NFS** ([5c3adcaf6f99](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=5c3adcaf6f99)): a use-after-free where memory shared by two kobjects could be freed before both
+were released.
 - **block** ([e0f2224433b1](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=e0f2224433b1)): a cached timestamp was not dropped after a flush, which made the disk
 stats wrong. I sent this one as part of my work at Virtuozzo.
 
